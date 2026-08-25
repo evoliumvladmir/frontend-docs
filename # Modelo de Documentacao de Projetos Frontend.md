@@ -7,7 +7,7 @@ Um projeto bem documentado promove fácil manutenção e adição de funcionalid
 Um projeto bem documentado evita retrabalho e promove o [método smart](https://vitorhpribeiro.medium.com/s-m-a-r-t-m-a-r-t-e-como-definir-metas-14772ee6155b)
 
 ## Características da Documentação
-A documentação deve incluir características que o Desenvolvedor julgar necessárias, porém existem algumas que sempre serão necessárias, tais como:
+A documentação deve incluir características que o Desenvolvedor julgar necessárias, porém existem algumas que serão necessárias maioritariamente, tais como:
 - Nome do Projeto
 - Breve descrição do Projeto
 - Regras de Negócio
@@ -25,7 +25,7 @@ _Por padrão, muitas tecnologias usam o formato `.md` (markdown) e isso cria um 
 
 ### Localização do Ficheiro
 Em geral, criamos o(s) documento(s) na raiz do projeto (recomendado) como `README.md`, como ilustrado abaixo:
-```txt
+```text
 src/
 |
 ├── outras_pastas/
@@ -36,7 +36,7 @@ src/
 └── readme.md									<- readme.md na raiz do projeto
 ```
 Uma boa alternativa é criar uma pasta na raiz do projeto, onde estarão agrupados todos os ficheiros e/ou subpastas referentes à documentação, tal como o exemplo abaixo:
-```txt
+```text
 src/
 |
 ├── outras_pastas/
